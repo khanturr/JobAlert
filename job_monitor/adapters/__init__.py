@@ -1,0 +1,1 @@
+"""Career-site adapters."""

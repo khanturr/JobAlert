@@ -1,0 +1,592 @@
+enabled,name,ats_type,slug,careers_url,metadata
+true,Abnormal Security,greenhouse,abnormalsecurity,https://job-boards.greenhouse.io/abnormalsecurity,
+true,Abridge,ashby,abridge,https://jobs.ashbyhq.com/abridge,
+true,Addepar,greenhouse,addepar1,https://job-boards.greenhouse.io/addepar1,
+true,Adobe,workday,,https://adobe.wd5.myworkdayjobs.com/external_experienced,"{""host"":""adobe.wd5.myworkdayjobs.com"",""tenant"":""adobe"",""site"":""external_experienced"",""max_pages"":3,""limit"":20,""fetch_details"":true}"
+true,Affirm,greenhouse,affirm,https://job-boards.greenhouse.io/affirm,
+true,Airbnb,greenhouse,airbnb,https://job-boards.greenhouse.io/airbnb,
+true,Airtable,greenhouse,airtable,https://job-boards.greenhouse.io/airtable,
+true,Algolia,greenhouse,algolia,https://job-boards.greenhouse.io/algolia,
+true,Amplitude,greenhouse,amplitude,https://job-boards.greenhouse.io/amplitude,
+true,Anduril,greenhouse,andurilindustries,https://job-boards.greenhouse.io/andurilindustries,
+true,Anthelion Capital,ashby,anthelioncap,https://jobs.ashbyhq.com/anthelioncap,
+true,Anthropic,greenhouse,anthropic,https://job-boards.greenhouse.io/anthropic,
+true,Anyscale,lever,anyscale,https://jobs.lever.co/anyscale,
+true,Applied Intuition,greenhouse,appliedintuition,https://job-boards.greenhouse.io/appliedintuition,
+true,Archer,greenhouse,archer56,https://job-boards.greenhouse.io/archer56,
+true,Asana,greenhouse,asana,https://job-boards.greenhouse.io/asana,
+true,Astranis,greenhouse,astranis,https://job-boards.greenhouse.io/astranis,
+true,Auctor,ashby,auctor,https://jobs.ashbyhq.com/auctor,
+true,Axiom,greenhouse,axiom,https://job-boards.greenhouse.io/axiom,
+true,Axon,greenhouse,axon,https://job-boards.greenhouse.io/axon,
+true,Base Power,ashby,base-power,https://jobs.ashbyhq.com/base-power,
+true,Baseten,ashby,baseten,https://jobs.ashbyhq.com/baseten,
+true,Benchling,ashby,benchling,https://jobs.ashbyhq.com/benchling,
+true,Block,greenhouse,block,https://job-boards.greenhouse.io/block,
+true,Braze,greenhouse,braze,https://job-boards.greenhouse.io/braze,
+true,Brex,greenhouse,brex,https://job-boards.greenhouse.io/brex,
+true,Calendly,greenhouse,calendly,https://job-boards.greenhouse.io/calendly,
+true,Capco,greenhouse,capco,https://job-boards.greenhouse.io/capco,
+true,Carta,greenhouse,carta,https://job-boards.greenhouse.io/carta,
+true,Carvana,greenhouse,carvana,https://job-boards.greenhouse.io/carvana,
+true,Chainguard,greenhouse,chainguard,https://job-boards.greenhouse.io/chainguard,
+true,Chime,greenhouse,chime,https://job-boards.greenhouse.io/chime,
+true,Clarity Innovations,greenhouse,clarityinnovates,https://job-boards.greenhouse.io/clarityinnovates,
+true,Clasp,ashby,clasp-group,https://jobs.ashbyhq.com/clasp-group,
+true,ClickHouse,greenhouse,clickhouse,https://job-boards.greenhouse.io/clickhouse,
+true,Cloudflare,greenhouse,cloudflare,https://job-boards.greenhouse.io/cloudflare,
+true,Cockroach Labs,greenhouse,cockroachlabs,https://job-boards.greenhouse.io/cockroachlabs,
+true,Codeway,lever,codeway,https://jobs.lever.co/codeway,
+true,Cognition,ashby,cognition,https://jobs.ashbyhq.com/cognition,
+true,Cohere,ashby,cohere,https://jobs.ashbyhq.com/cohere,
+true,Coinbase,greenhouse,coinbase,https://job-boards.greenhouse.io/coinbase,
+true,CoreWeave,greenhouse,coreweave,https://job-boards.greenhouse.io/coreweave,
+true,Coursera,greenhouse,coursera,https://job-boards.greenhouse.io/coursera,
+true,CTGT,ashby,ctgt,https://jobs.ashbyhq.com/ctgt,
+true,Cursor,ashby,cursor,https://jobs.ashbyhq.com/cursor,
+true,Dark Wolf Solutions,greenhouse,darkwolfsolutions,https://job-boards.greenhouse.io/darkwolfsolutions,
+true,Databricks,greenhouse,databricks,https://job-boards.greenhouse.io/databricks,
+true,Decagon,ashby,decagon,https://jobs.ashbyhq.com/decagon,
+true,Deel,ashby,deel,https://jobs.ashbyhq.com/deel,
+true,Docker,ashby,docker,https://jobs.ashbyhq.com/docker,
+true,Dream Games,lever,dreamgames,https://jobs.lever.co/dreamgames,
+true,Edison Scientific,ashby,Edison%20Scientific,https://jobs.ashbyhq.com/Edison%20Scientific,
+true,ElevenLabs,ashby,elevenlabs,https://jobs.ashbyhq.com/elevenlabs,
+true,Epic Games,greenhouse,epicgames,https://job-boards.greenhouse.io/epicgames,
+true,Factory,ashby,factory,https://jobs.ashbyhq.com/factory,
+true,Figma,greenhouse,figma,https://job-boards.greenhouse.io/figma,
+true,Flexport,greenhouse,flexport,https://job-boards.greenhouse.io/flexport,
+true,Freeform,greenhouse,freeformfuturecorp,https://job-boards.greenhouse.io/freeformfuturecorp,
+true,G2i,ashby,g2i,https://jobs.ashbyhq.com/g2i,
+true,Gamma,ashby,gamma,https://jobs.ashbyhq.com/gamma,
+true,Gemini,greenhouse,gemini,https://job-boards.greenhouse.io/gemini,
+true,Glean,greenhouse,gleanwork,https://job-boards.greenhouse.io/gleanwork,
+true,Good Job Games,greenhouse,goodjobgames,https://job-boards.greenhouse.io/goodjobgames,
+true,Grafana Labs,greenhouse,grafanalabs,https://job-boards.greenhouse.io/grafanalabs,
+true,Graphcore,greenhouse,graphcore,https://job-boards.greenhouse.io/graphcore,
+true,Greenhouse,greenhouse,greenhouse,https://job-boards.greenhouse.io/greenhouse,
+true,GridCARE,ashby,gridcare,https://jobs.ashbyhq.com/gridcare,
+true,Gridmatic,lever,gridmatic,https://jobs.lever.co/gridmatic,
+true,Gridware,lever,gridware,https://jobs.lever.co/gridware,
+true,HappyRobot,ashby,happyrobot.ai,https://jobs.ashbyhq.com/happyrobot.ai,
+true,Harmattan AI,ashby,harmattan-ai,https://jobs.ashbyhq.com/harmattan-ai,
+true,Harvey,ashby,harvey,https://jobs.ashbyhq.com/harvey,
+true,Included Health,lever,includedhealth,https://jobs.lever.co/includedhealth,
+true,Instabase,greenhouse,instabase,https://job-boards.greenhouse.io/instabase,
+true,Interview Kickstart,greenhouse,interviewkickstart,https://job-boards.greenhouse.io/interviewkickstart,
+true,Iterable,greenhouse,iterable,https://job-boards.greenhouse.io/iterable,
+true,Jane Street,greenhouse,janestreet,https://job-boards.greenhouse.io/janestreet,
+true,Kairon Health,ashby,kairon-health,https://jobs.ashbyhq.com/kairon-health,
+true,Kaizen Labs,ashby,kaizenlabs,https://jobs.ashbyhq.com/kaizenlabs,
+true,Kalshi,greenhouse,kalshi,https://job-boards.greenhouse.io/kalshi,
+true,Khan Academy,greenhouse,khanacademy,https://job-boards.greenhouse.io/khanacademy,
+true,Klaviyo,greenhouse,klaviyo,https://job-boards.greenhouse.io/klaviyo,
+true,Komodo Health,greenhouse,komodohealth,https://job-boards.greenhouse.io/komodohealth,
+true,Labelbox,greenhouse,labelbox,https://job-boards.greenhouse.io/labelbox,
+true,Lambda,ashby,lambda,https://jobs.ashbyhq.com/lambda,
+true,LangChain,ashby,langchain,https://jobs.ashbyhq.com/langchain,
+true,Lattice,greenhouse,lattice,https://job-boards.greenhouse.io/lattice,
+true,Launch Potato,greenhouse,launch2,https://job-boards.greenhouse.io/launch2,
+true,Linear,ashby,linear,https://jobs.ashbyhq.com/linear,
+true,Lovable,greenhouse,lovable,https://job-boards.greenhouse.io/lovable,
+true,Lucid Motors,greenhouse,lucidmotors,https://job-boards.greenhouse.io/lucidmotors,
+true,Lyft,greenhouse,lyft,https://job-boards.greenhouse.io/lyft,
+true,Maven Robotics,greenhouse,mavenrobotics,https://job-boards.greenhouse.io/mavenrobotics,
+true,Mercor,ashby,mercor,https://jobs.ashbyhq.com/mercor,
+true,Mercury,greenhouse,mercury,https://job-boards.greenhouse.io/mercury,
+true,Metabit Technology,greenhouse,metabittechnologyllc,https://job-boards.greenhouse.io/metabittechnologyllc,
+true,Mistral AI,lever,mistral,https://jobs.lever.co/mistral,
+true,Modal,ashby,modal,https://jobs.ashbyhq.com/modal,
+true,Modern Treasury,ashby,moderntreasury,https://jobs.ashbyhq.com/moderntreasury,
+true,MongoDB,greenhouse,mongodb,https://job-boards.greenhouse.io/mongodb,
+true,Motional,greenhouse,motional,https://job-boards.greenhouse.io/motional,
+true,MotherDuck,ashby,motherduck,https://jobs.ashbyhq.com/motherduck,
+true,Nace AI,ashby,nace.ai,https://jobs.ashbyhq.com/nace.ai,
+true,Natera,greenhouse,natera,https://job-boards.greenhouse.io/natera,
+true,Neon,lever,neon,https://jobs.lever.co/neon,
+true,Nextdoor,greenhouse,nextdoor,https://job-boards.greenhouse.io/nextdoor,
+true,Normal Computing,ashby,NormalComputing,https://jobs.ashbyhq.com/NormalComputing,
+true,Notion,ashby,notion,https://jobs.ashbyhq.com/notion,
+true,Nuro,greenhouse,nuro,https://job-boards.greenhouse.io/nuro,
+true,NVIDIA,workday,,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite,"{""host"":""nvidia.wd5.myworkdayjobs.com"",""tenant"":""nvidia"",""site"":""NVIDIAExternalCareerSite"",""max_pages"":3,""limit"":20,""fetch_details"":true}"
+true,Okta,greenhouse,okta,https://job-boards.greenhouse.io/okta,
+true,OpenAI,ashby,openai,https://jobs.ashbyhq.com/openai,
+true,OpenX,lever,openx,https://jobs.lever.co/openx,
+true,Oscar Health,greenhouse,oscar,https://job-boards.greenhouse.io/oscar,
+true,Palantir,lever,palantir,https://jobs.lever.co/palantir,
+true,Path Robotics,greenhouse,pathrobotics,https://job-boards.greenhouse.io/pathrobotics,
+true,Percepta,ashby,percepta,https://jobs.ashbyhq.com/percepta,
+true,Perpay,greenhouse,perpay,https://job-boards.greenhouse.io/perpay,
+true,Perplexity,ashby,perplexity,https://jobs.ashbyhq.com/perplexity,
+true,Persona,ashby,persona,https://jobs.ashbyhq.com/persona,
+true,Pika,ashby,pika,https://jobs.ashbyhq.com/pika,
+true,Pinecone,ashby,pinecone,https://jobs.ashbyhq.com/pinecone,
+true,Pinterest,greenhouse,pinterest,https://job-boards.greenhouse.io/pinterest,
+true,Plaid,lever,plaid,https://jobs.lever.co/plaid,
+true,PlanetScale,greenhouse,planetscale,https://job-boards.greenhouse.io/planetscale,
+true,PostHog,ashby,posthog,https://jobs.ashbyhq.com/posthog,
+true,Postman,greenhouse,postman,https://job-boards.greenhouse.io/postman,
+true,Promise,ashby,Promise,https://jobs.ashbyhq.com/Promise,
+true,Ramp,ashby,ramp,https://jobs.ashbyhq.com/ramp,
+true,Recursion,greenhouse,recursionpharmaceuticals,https://job-boards.greenhouse.io/recursionpharmaceuticals,
+true,Reddit,greenhouse,reddit,https://job-boards.greenhouse.io/reddit,
+true,Relativity Space,greenhouse,relativity,https://job-boards.greenhouse.io/relativity,
+true,Replit,ashby,replit,https://jobs.ashbyhq.com/replit,
+true,Robinhood,greenhouse,robinhood,https://job-boards.greenhouse.io/robinhood,
+true,Roblox,greenhouse,roblox,https://job-boards.greenhouse.io/roblox,
+true,Roku,greenhouse,roku,https://job-boards.greenhouse.io/roku,
+true,Runway,ashby,runway,https://jobs.ashbyhq.com/runway,
+true,Salesforce,workday,,https://salesforce.wd12.myworkdayjobs.com/External_Career_Site,"{""host"":""salesforce.wd12.myworkdayjobs.com"",""tenant"":""salesforce"",""site"":""External_Career_Site"",""max_pages"":3,""limit"":20,""fetch_details"":true}"
+true,Samsara,greenhouse,samsara,https://job-boards.greenhouse.io/samsara,
+true,Scale AI,greenhouse,scaleai,https://job-boards.greenhouse.io/scaleai,
+true,Shield AI,lever,shieldai,https://jobs.lever.co/shieldai,
+true,Sierra,ashby,sierra,https://jobs.ashbyhq.com/sierra,
+true,Sigma Computing,greenhouse,sigmacomputing,https://job-boards.greenhouse.io/sigmacomputing,
+true,SimpleClosure,ashby,simpleclosure,https://jobs.ashbyhq.com/simpleclosure,
+true,Skydio,ashby,skydio,https://jobs.ashbyhq.com/skydio,
+true,Snorkel AI,greenhouse,snorkelai,https://job-boards.greenhouse.io/snorkelai,
+true,SoFi,greenhouse,sofi,https://job-boards.greenhouse.io/sofi,
+true,Sourcegraph,greenhouse,sourcegraph91,https://job-boards.greenhouse.io/sourcegraph91,
+true,SpaceX,greenhouse,spacex,https://job-boards.greenhouse.io/spacex,
+true,Spotify,lever,spotify,https://jobs.lever.co/spotify,
+true,Stripe,greenhouse,stripe,https://job-boards.greenhouse.io/stripe,
+true,Substack,ashby,substack,https://jobs.ashbyhq.com/substack,
+true,Tabs,ashby,tabs,https://jobs.ashbyhq.com/tabs,
+true,Tailscale,greenhouse,tailscale,https://job-boards.greenhouse.io/tailscale,
+true,Tines,greenhouse,tines,https://job-boards.greenhouse.io/tines,
+true,Toast,greenhouse,toast,https://job-boards.greenhouse.io/toast,
+true,Together AI,greenhouse,togetherai,https://job-boards.greenhouse.io/togetherai,
+true,Twilio,greenhouse,twilio,https://job-boards.greenhouse.io/twilio,
+true,Twitch,greenhouse,twitch,https://job-boards.greenhouse.io/twitch,
+true,Udemy,greenhouse,udemy,https://job-boards.greenhouse.io/udemy,
+true,Unity,greenhouse,unity3d,https://job-boards.greenhouse.io/unity3d,
+true,Vanta,ashby,vanta,https://jobs.ashbyhq.com/vanta,
+true,Vercel,greenhouse,vercel,https://job-boards.greenhouse.io/vercel,
+true,Verkada,greenhouse,verkada,https://job-boards.greenhouse.io/verkada,
+true,Viral Nation,greenhouse,viralnation,https://job-boards.greenhouse.io/viralnation,
+true,Watershed,greenhouse,watershed,https://job-boards.greenhouse.io/watershed,
+true,Waymo,greenhouse,waymo,https://job-boards.greenhouse.io/waymo,
+true,Wayve,greenhouse,wayve,https://job-boards.greenhouse.io/wayve,
+true,Webflow,greenhouse,webflow,https://job-boards.greenhouse.io/webflow,
+true,Wiz,greenhouse,wizinc,https://job-boards.greenhouse.io/wizinc,
+true,Workato,greenhouse,workato,https://job-boards.greenhouse.io/workato,
+true,Workstream,greenhouse,workstream,https://job-boards.greenhouse.io/workstream,
+true,xAI,greenhouse,xai,https://job-boards.greenhouse.io/xai,
+true,Zip,ashby,zip,https://jobs.ashbyhq.com/zip,
+true,Zoox,lever,zoox,https://jobs.lever.co/zoox,
+true,Nutanix,jobvite,nutanix,https://jobs.jobvite.com/nutanix,
+true,Bunq,recruitee,bunq,https://bunq.recruitee.com,
+true,Source.ag,recruitee,sourceag,https://sourceag.recruitee.com,
+true,Bosch,smartrecruiters,BoschGroup,https://jobs.smartrecruiters.com/BoschGroup,
+true,Cint,smartrecruiters,Cint,https://jobs.smartrecruiters.com/Cint,
+true,Colliers,smartrecruiters,Colliers,https://jobs.smartrecruiters.com/Colliers,
+true,Dataiku SmartRecruiters,smartrecruiters,Dataiku,https://jobs.smartrecruiters.com/Dataiku,
+true,Delivery Hero,smartrecruiters,DeliveryHero,https://jobs.smartrecruiters.com/DeliveryHero,
+true,Docplanner,smartrecruiters,Docplanner,https://jobs.smartrecruiters.com/Docplanner,
+true,EcoVadis,smartrecruiters,EcoVadis,https://jobs.smartrecruiters.com/EcoVadis,
+true,NielsenIQ,smartrecruiters,NielsenIQ,https://jobs.smartrecruiters.com/NielsenIQ,
+true,ServiceNow,smartrecruiters,ServiceNow,https://jobs.smartrecruiters.com/ServiceNow,
+true,Sportradar,smartrecruiters,Sportradar,https://jobs.smartrecruiters.com/Sportradar,
+true,Ubisoft,smartrecruiters,Ubisoft2,https://jobs.smartrecruiters.com/Ubisoft2,
+true,Visa,smartrecruiters,Visa,https://jobs.smartrecruiters.com/Visa,
+true,Wise,smartrecruiters,Wise,https://jobs.smartrecruiters.com/Wise,
+true,Netguru,workable,netguru,https://apply.workable.com/netguru,
+true,Crusoe,ashby,crusoe,https://jobs.ashbyhq.com/crusoe,
+true,Watershed Ashby,ashby,watershed,https://jobs.ashbyhq.com/watershed,
+true,Checkr,greenhouse,checkr,https://job-boards.greenhouse.io/checkr,
+true,CircleCI,greenhouse,circleci,https://job-boards.greenhouse.io/circleci,
+true,Collective Health,greenhouse,collectivehealth,https://job-boards.greenhouse.io/collectivehealth,
+true,Dagster Labs,greenhouse,dagsterlabs,https://job-boards.greenhouse.io/dagsterlabs,
+true,DigitalOcean,greenhouse,digitalocean98,https://job-boards.greenhouse.io/digitalocean98,
+true,Elastic,greenhouse,elastic,https://job-boards.greenhouse.io/elastic,
+true,Faire,greenhouse,faire,https://job-boards.greenhouse.io/faire,
+true,Gusto,greenhouse,gusto,https://job-boards.greenhouse.io/gusto,
+true,Hightouch,greenhouse,hightouch,https://job-boards.greenhouse.io/hightouch,
+true,Instawork,greenhouse,instawork,https://job-boards.greenhouse.io/instawork,
+true,LaunchDarkly,greenhouse,launchdarkly,https://job-boards.greenhouse.io/launchdarkly,
+true,Modern Health,greenhouse,modernhealth,https://job-boards.greenhouse.io/modernhealth,
+true,Pulley,greenhouse,pulley,https://job-boards.greenhouse.io/pulley,
+true,Braintrust,ashby,braintrust,https://jobs.ashbyhq.com/braintrust,
+true,Cartesia,ashby,cartesia,https://jobs.ashbyhq.com/cartesia,
+true,Clerk,ashby,clerk,https://jobs.ashbyhq.com/clerk,
+true,Elicit,ashby,elicit,https://jobs.ashbyhq.com/elicit,
+true,Etched,ashby,etched,https://jobs.ashbyhq.com/etched,
+true,Granola,ashby,granola,https://jobs.ashbyhq.com/granola,
+true,Heron Data,ashby,herondata,https://jobs.ashbyhq.com/herondata,
+true,Krea,ashby,krea,https://jobs.ashbyhq.com/krea,
+true,Lindy,ashby,lindy,https://jobs.ashbyhq.com/lindy,
+true,Mintlify,ashby,mintlify,https://jobs.ashbyhq.com/mintlify,
+true,Nomic,ashby,nomic,https://jobs.ashbyhq.com/nomic,
+true,Nooks,ashby,nooks,https://jobs.ashbyhq.com/nooks,
+true,Opal,ashby,opal,https://jobs.ashbyhq.com/opal,
+true,Orb,ashby,orb,https://jobs.ashbyhq.com/orb,
+true,Polar,ashby,polar,https://jobs.ashbyhq.com/polar,
+true,Poolside,ashby,poolside,https://jobs.ashbyhq.com/poolside,
+true,Radiant,ashby,radiant,https://jobs.ashbyhq.com/radiant,
+true,Resend,ashby,resend,https://jobs.ashbyhq.com/resend,
+true,Rilla,ashby,rilla,https://jobs.ashbyhq.com/rilla,
+true,Rogo,ashby,rogo,https://jobs.ashbyhq.com/rogo,
+true,Rutter,ashby,rutter,https://jobs.ashbyhq.com/rutter,
+true,Tavus,ashby,tavus,https://jobs.ashbyhq.com/tavus,
+true,Traba,ashby,traba,https://jobs.ashbyhq.com/traba,
+true,Unify,ashby,unify,https://jobs.ashbyhq.com/unify,
+true,Vapi,ashby,vapi,https://jobs.ashbyhq.com/vapi,
+true,Writer,ashby,writer,https://jobs.ashbyhq.com/writer,
+true,Backblaze,greenhouse,backblaze,https://job-boards.greenhouse.io/backblaze,
+true,Branch,greenhouse,branch,https://job-boards.greenhouse.io/branch,
+true,Branch Metrics,greenhouse,branchmetrics,https://job-boards.greenhouse.io/branchmetrics,
+true,Bugcrowd,greenhouse,bugcrowd,https://job-boards.greenhouse.io/bugcrowd,
+true,Capella Space,greenhouse,capellaspace,https://job-boards.greenhouse.io/capellaspace,
+true,Cohere Health,greenhouse,coherehealth,https://job-boards.greenhouse.io/coherehealth,
+true,Cribl,greenhouse,cribl,https://job-boards.greenhouse.io/cribl,
+true,Dataiku,greenhouse,dataiku,https://job-boards.greenhouse.io/dataiku,
+true,Descript,greenhouse,descript,https://job-boards.greenhouse.io/descript,
+true,Domino Data Lab,greenhouse,dominodatalab,https://job-boards.greenhouse.io/dominodatalab,
+true,Feedzai,greenhouse,feedzai,https://job-boards.greenhouse.io/feedzai,
+true,Figure AI,greenhouse,figureai,https://job-boards.greenhouse.io/figureai,
+true,Five9,greenhouse,five9,https://job-boards.greenhouse.io/five9,
+true,Fivetran,greenhouse,fivetran,https://job-boards.greenhouse.io/fivetran,
+true,Grow Therapy,greenhouse,growtherapy,https://job-boards.greenhouse.io/growtherapy,
+true,Headway,greenhouse,headway,https://job-boards.greenhouse.io/headway,
+true,Hebbia,greenhouse,hebbia,https://job-boards.greenhouse.io/hebbia,
+true,Honeycomb,greenhouse,honeycomb,https://job-boards.greenhouse.io/honeycomb,
+true,Imbue,greenhouse,imbue,https://job-boards.greenhouse.io/imbue,
+true,Jamf,greenhouse,jamf,https://job-boards.greenhouse.io/jamf,
+true,Lightmatter,greenhouse,lightmatter,https://job-boards.greenhouse.io/lightmatter,
+true,Materialize,greenhouse,materialize,https://job-boards.greenhouse.io/materialize,
+true,MatX,greenhouse,matx,https://job-boards.greenhouse.io/matx,
+true,MinIO,greenhouse,minio,https://job-boards.greenhouse.io/minio,
+true,Motive,greenhouse,motive,https://job-boards.greenhouse.io/motive,
+true,PagerDuty,greenhouse,pagerduty,https://job-boards.greenhouse.io/pagerduty,
+true,Patch,greenhouse,patch,https://job-boards.greenhouse.io/patch,
+true,Planet Labs,greenhouse,planetlabs,https://job-boards.greenhouse.io/planetlabs,
+true,Pomelo Care,greenhouse,pomelocare,https://job-boards.greenhouse.io/pomelocare,
+true,Redwood Materials,greenhouse,redwoodmaterials,https://job-boards.greenhouse.io/redwoodmaterials,
+true,Riskified,greenhouse,riskified,https://job-boards.greenhouse.io/riskified,
+true,Rocket Lab,greenhouse,rocketlab,https://job-boards.greenhouse.io/rocketlab,
+true,Rubrik,greenhouse,rubrik,https://job-boards.greenhouse.io/rubrik,
+true,SingleStore,greenhouse,singlestore,https://job-boards.greenhouse.io/singlestore,
+true,Tanium,greenhouse,tanium,https://job-boards.greenhouse.io/tanium,
+true,Tenstorrent,greenhouse,tenstorrent,https://job-boards.greenhouse.io/tenstorrent,
+true,Thirty Madison,greenhouse,thirtymadison,https://job-boards.greenhouse.io/thirtymadison,
+true,Torc Robotics,greenhouse,torcrobotics,https://job-boards.greenhouse.io/torcrobotics,
+true,Wasabi,greenhouse,wasabi,https://job-boards.greenhouse.io/wasabi,
+true,World Labs,greenhouse,worldlabs,https://job-boards.greenhouse.io/worldlabs,
+true,Yext,greenhouse,yext,https://job-boards.greenhouse.io/yext,
+true,Yugabyte,greenhouse,yugabyte,https://job-boards.greenhouse.io/yugabyte,
+true,Zscaler,greenhouse,zscaler,https://job-boards.greenhouse.io/zscaler,
+true,Zuora,greenhouse,zuora,https://job-boards.greenhouse.io/zuora,
+true,Mindtickle,lever,mindtickle,https://jobs.lever.co/mindtickle,
+true,Toptal,lever,toptal,https://jobs.lever.co/toptal,
+true,8VC,ashby,8vc,https://jobs.ashbyhq.com/8vc,
+true,AeroVect,ashby,AeroVect,https://jobs.ashbyhq.com/AeroVect,
+true,Agentis Capital,ashby,Agentis-Capital-Advisors,https://jobs.ashbyhq.com/Agentis-Capital-Advisors,
+true,Cyvl,ashby,cyvl,https://jobs.ashbyhq.com/cyvl,
+true,ALSO,ashby,Ridealso,https://jobs.ashbyhq.com/Ridealso,
+true,Angle Health,ashby,anglehealth,https://jobs.ashbyhq.com/anglehealth,
+true,Baton Corporation,ashby,batoncorporation,https://jobs.ashbyhq.com/batoncorporation,
+true,Brain Co.,ashby,brainco,https://jobs.ashbyhq.com/brainco,
+true,Citizen Health,ashby,Citizen Health,https://jobs.ashbyhq.com/Citizen Health,
+true,Context,ashby,context,https://jobs.ashbyhq.com/context,
+true,Continue,ashby,continue,https://jobs.ashbyhq.com/continue,
+true,Coverdash,ashby,coverdash,https://jobs.ashbyhq.com/coverdash,
+true,Creatify Lab,ashby,creatify,https://jobs.ashbyhq.com/creatify,
+true,d-Matrix,ashby,d-Matrix,https://jobs.ashbyhq.com/d-Matrix,
+true,Deliveroo,ashby,deliveroo,https://jobs.ashbyhq.com/deliveroo,
+true,Ellipsis Labs,ashby,ellipsislabs,https://jobs.ashbyhq.com/ellipsislabs,
+true,Equip Health,ashby,equip,https://jobs.ashbyhq.com/equip,
+true,Eventual,ashby,eventualcomputing,https://jobs.ashbyhq.com/eventualcomputing,
+true,Farsight,ashby,farsight,https://jobs.ashbyhq.com/farsight,
+true,Foxglove,ashby,foxglove,https://jobs.ashbyhq.com/foxglove,
+true,G2,ashby,G2,https://jobs.ashbyhq.com/G2,
+true,Giga AI,ashby,gigaml,https://jobs.ashbyhq.com/gigaml,
+true,Glide,ashby,glide,https://jobs.ashbyhq.com/glide,
+true,Handshake,ashby,handshake,https://jobs.ashbyhq.com/handshake,
+true,Hayden AI,ashby,haydenai,https://jobs.ashbyhq.com/haydenai,
+true,HCompany,ashby,hcompany,https://jobs.ashbyhq.com/hcompany,
+true,Higharc,ashby,higharc,https://jobs.ashbyhq.com/higharc,
+true,Hippocratic AI,ashby,Hippocratic AI,https://jobs.ashbyhq.com/Hippocratic AI,
+true,Illumio,ashby,illumio,https://jobs.ashbyhq.com/illumio,
+true,Insitro,ashby,insitro,https://jobs.ashbyhq.com/insitro,
+true,Interplay,ashby,interplay,https://jobs.ashbyhq.com/interplay,
+true,Juniper Square,ashby,junipersquare,https://jobs.ashbyhq.com/junipersquare,
+true,Kognitos,ashby,Kognitos,https://jobs.ashbyhq.com/Kognitos,
+true,Latitude.io,ashby,latitude,https://jobs.ashbyhq.com/latitude,
+true,Lightfield,ashby,Lightfield,https://jobs.ashbyhq.com/Lightfield,
+true,Liquid,ashby,liquid,https://jobs.ashbyhq.com/liquid,
+true,Mariana Minerals,ashby,marianaminerals,https://jobs.ashbyhq.com/marianaminerals,
+true,Mirage,ashby,mirage,https://jobs.ashbyhq.com/mirage,
+true,Monarch Money,ashby,monarchmoney,https://jobs.ashbyhq.com/monarchmoney,
+true,N1,ashby,n1,https://jobs.ashbyhq.com/n1,
+true,Nascent,ashby,nascent,https://jobs.ashbyhq.com/nascent,
+true,Nectar Social,ashby,nectar-social,https://jobs.ashbyhq.com/nectar-social,
+true,Netic,ashby,netic,https://jobs.ashbyhq.com/netic,
+true,Northslope Technologies,ashby,northslope-technologies,https://jobs.ashbyhq.com/northslope-technologies,
+true,OpusClip,ashby,opusclip,https://jobs.ashbyhq.com/opusclip,
+true,Output Biosciences,ashby,output,https://jobs.ashbyhq.com/output,
+true,Overview Energy,ashby,overviewenergy,https://jobs.ashbyhq.com/overviewenergy,
+true,Parallel Web Systems,ashby,parallel,https://jobs.ashbyhq.com/parallel,
+true,Phia,ashby,phia,https://jobs.ashbyhq.com/phia,
+true,Poshmark,ashby,poshmark,https://jobs.ashbyhq.com/poshmark,
+true,Realm,ashby,realmalliance,https://jobs.ashbyhq.com/realmalliance,
+true,SentiLink,ashby,sentilink,https://jobs.ashbyhq.com/sentilink,
+true,Socure,ashby,socure,https://jobs.ashbyhq.com/socure,
+true,Taara,ashby,taaraconnect,https://jobs.ashbyhq.com/taaraconnect,
+true,Tessera Labs,ashby,tessera-labs,https://jobs.ashbyhq.com/tessera-labs,
+true,Tilde Research,ashby,tilderesearch,https://jobs.ashbyhq.com/tilderesearch,
+true,Titan,ashby,titan-msp,https://jobs.ashbyhq.com/titan-msp,
+true,Tuesday Lab,ashby,tuesday-lab,https://jobs.ashbyhq.com/tuesday-lab,
+true,Uncountable,ashby,uncountable,https://jobs.ashbyhq.com/uncountable,
+true,Unwrap,ashby,Unwrap,https://jobs.ashbyhq.com/Unwrap,
+true,Vantage,ashby,vantage,https://jobs.ashbyhq.com/vantage,
+true,Vendelux,ashby,vendelux,https://jobs.ashbyhq.com/vendelux,
+true,Whatnot,ashby,whatnot,https://jobs.ashbyhq.com/whatnot,
+true,WindBorne Systems,ashby,windborne-systems,https://jobs.ashbyhq.com/windborne-systems,
+true,Zello,ashby,Zello,https://jobs.ashbyhq.com/Zello,
+true,Actian,lever,actian,https://jobs.lever.co/actian,
+true,Age of Learning,lever,aofl,https://jobs.lever.co/aofl,
+true,AllTrails,lever,alltrails,https://jobs.lever.co/alltrails,
+true,Bright Machines,lever,brightmachines,https://jobs.lever.co/brightmachines,
+true,CesiumAstro,lever,CesiumAstro,https://jobs.lever.co/CesiumAstro,
+true,Clearer.io,lever,Clearer,https://jobs.lever.co/Clearer,
+true,CLO Virtual Fashion,lever,clovirtualfashion,https://jobs.lever.co/clovirtualfashion,
+true,Cloudforce,lever,go-cloudforce,https://jobs.lever.co/go-cloudforce,
+true,Drivemode,lever,drivemode,https://jobs.lever.co/drivemode,
+true,Energy Vault,lever,EnergyVault,https://jobs.lever.co/EnergyVault,
+true,EQ Bank,lever,eqbank,https://jobs.lever.co/eqbank,
+true,Firemon,lever,firemon,https://jobs.lever.co/firemon,
+true,Gr0,lever,gr0,https://jobs.lever.co/gr0,
+true,Greenlight,lever,greenlight,https://jobs.lever.co/greenlight,
+true,Hanna Andersson,lever,hannaandersson,https://jobs.lever.co/hannaandersson,
+true,Hermeus,lever,hermeus,https://jobs.lever.co/hermeus,
+true,HRL Laboratories,lever,dodmg,https://jobs.lever.co/dodmg,
+true,IMO Health,lever,imo-online,https://jobs.lever.co/imo-online,
+true,Ivo,lever,ivo,https://jobs.lever.co/ivo,
+true,Latitude,lever,latitudeinc,https://jobs.lever.co/latitudeinc,
+true,Lendbuzz,lever,lendbuzz,https://jobs.lever.co/lendbuzz,
+true,Level AI,lever,levelai,https://jobs.lever.co/levelai,
+true,Lexeo Therapeutics,lever,lexeotx,https://jobs.lever.co/lexeotx,
+true,Mercedes-Benz,lever,MBRDNA,https://jobs.lever.co/MBRDNA,
+true,Multiply Labs,lever,multiplylabs,https://jobs.lever.co/multiplylabs,
+true,Octopus Energy,lever,octoenergy,https://jobs.lever.co/octoenergy,
+true,PingWind,lever,pingwind,https://jobs.lever.co/pingwind,
+true,Pivot Energy,lever,pivotenergy,https://jobs.lever.co/pivotenergy,
+true,Revefi,lever,revefi,https://jobs.lever.co/revefi,
+true,SoloPulse,lever,solopulseco,https://jobs.lever.co/solopulseco,
+true,Tahoe Therapeutics,lever,tahoebio-ai,https://jobs.lever.co/tahoebio-ai,
+true,Teleo,lever,teleo,https://jobs.lever.co/teleo,
+true,Toyota Research Institute,lever,tri,https://jobs.lever.co/tri,
+true,Veeva Systems,lever,veeva,https://jobs.lever.co/veeva,
+true,Very Good Security,lever,verygoodsecurity,https://jobs.lever.co/verygoodsecurity,
+true,WeRide,lever,weride,https://jobs.lever.co/weride,
+true,Whoop,lever,whoop,https://jobs.lever.co/whoop,
+true,Wyetech,lever,wyetechllc,https://jobs.lever.co/wyetechllc,
+true,ATPCO,smartrecruiters,ATPCO1,https://jobs.smartrecruiters.com/ATPCO1,
+true,IFS,smartrecruiters,IFS1,https://jobs.smartrecruiters.com/IFS1,
+true,Infojini,smartrecruiters,InfojiniInc1,https://jobs.smartrecruiters.com/InfojiniInc1,
+true,Insilico Logix,smartrecruiters,InsilicoLogix,https://jobs.smartrecruiters.com/InsilicoLogix,
+true,Kioxia,smartrecruiters,Kioxia,https://jobs.smartrecruiters.com/Kioxia,
+true,KRG Technologies,smartrecruiters,KrgTechnologyInc,https://jobs.smartrecruiters.com/KrgTechnologyInc,
+true,Lawrence Livermore National Laboratory (LLNL),smartrecruiters,LLNL,https://jobs.smartrecruiters.com/LLNL,
+true,LAXIR,smartrecruiters,Laxir1,https://jobs.smartrecruiters.com/Laxir1,
+true,Legal & General,smartrecruiters,LegalAndGeneral,https://jobs.smartrecruiters.com/LegalAndGeneral,
+true,MAT Holdings,smartrecruiters,MATHoldings,https://jobs.smartrecruiters.com/MATHoldings,
+true,MSX International,smartrecruiters,MSXInternational,https://jobs.smartrecruiters.com/MSXInternational,
+true,Nexthink,smartrecruiters,Nexthink,https://jobs.smartrecruiters.com/Nexthink,
+true,Nielsen,smartrecruiters,TheNielsenCompany,https://jobs.smartrecruiters.com/TheNielsenCompany,
+true,North Star Staffing Solutions,smartrecruiters,NorthStarStaffingSolutions1,https://jobs.smartrecruiters.com/NorthStarStaffingSolutions1,
+true,Northwestern Mutual,smartrecruiters,NorthwesternMutual,https://jobs.smartrecruiters.com/NorthwesternMutual,
+true,Red Bull,smartrecruiters,RedBull,https://jobs.smartrecruiters.com/RedBull,
+true,Sandisk,smartrecruiters,Sandisk,https://jobs.smartrecruiters.com/Sandisk,
+true,Smiths Detection,smartrecruiters,SmithsGroup2,https://jobs.smartrecruiters.com/SmithsGroup2,
+true,Société Générale de Surveillance (SGS),smartrecruiters,SGS,https://jobs.smartrecruiters.com/SGS,
+true,Software Quality Experts,smartrecruiters,SQexpetsLLC,https://jobs.smartrecruiters.com/SQexpetsLLC,
+true,Veolia,smartrecruiters,VeoliaEnvironnementSA,https://jobs.smartrecruiters.com/VeoliaEnvironnementSA,
+true,Wabtec,smartrecruiters,Wabtec,https://jobs.smartrecruiters.com/Wabtec,
+true,Western Digital,smartrecruiters,WesternDigital,https://jobs.smartrecruiters.com/WesternDigital,
+true,Westgate Resorts,smartrecruiters,WestgateResorts,https://jobs.smartrecruiters.com/WestgateResorts,
+true,Benjamin Moore,icims,careers-benjaminmoore,https://careers-benjaminmoore.icims.com/jobs/search,
+true,Bio-Rad Laboratories,icims,careers-biorad,https://careers-biorad.icims.com/jobs/search,
+true,CalAmp,icims,careers-calamp,https://careers-calamp.icims.com/jobs/search,
+true,Canon,icims,external-canoncareers,https://external-canoncareers.icims.com/jobs/search,
+true,Cotiviti,icims,careers-cotiviti,https://careers-cotiviti.icims.com/jobs/search,
+true,Dayton Freight Lines,icims,careers-daytonfreight,https://careers-daytonfreight.icims.com/jobs/search,
+true,EaglePicher Technologies,icims,careers-eaglepicher,https://careers-eaglepicher.icims.com/jobs/search,
+true,Empower AI,icims,careers-empowerai,https://careers-empowerai.icims.com/jobs/search,
+true,Endeavor Air,icims,careers-endeavorair,https://careers-endeavorair.icims.com/jobs/search,
+true,Gannett Fleming,icims,careers-gannettfleming,https://careers-gannettfleming.icims.com/jobs/search,
+true,General Dynamics Mission Systems,icims,careers-gdms,https://careers-gdms.icims.com/jobs/search,
+true,Geosyntec Consultants,icims,careers-geosyntec,https://careers-geosyntec.icims.com/jobs/search,
+true,JK Moving Services,icims,careers-jkmoving,https://careers-jkmoving.icims.com/jobs/search,
+true,Joint Commission,icims,careers-jointcommission,https://careers-jointcommission.icims.com/jobs/search,
+true,Kinaxis,icims,careers-kinaxis,https://careers-kinaxis.icims.com/jobs/search,
+true,Legrand North America,icims,jobs-legrand,https://jobs-legrand.icims.com/jobs/search,
+true,Lennox International,icims,uscareers-lennox,https://uscareers-lennox.icims.com/jobs/search,
+true,LMI,icims,careers-lmi,https://careers-lmi.icims.com/jobs/search,
+true,MAG Aerospace,icims,careers-magaero,https://careers-magaero.icims.com/jobs/search,
+true,PDS Health,icims,pdshcareers-pdshealth,https://pdshcareers-pdshealth.icims.com/jobs/search,
+true,Peraton,icims,careers-peraton,https://careers-peraton.icims.com/jobs/search,
+true,PowerSchool Group,icims,careers-powerschool,https://careers-powerschool.icims.com/jobs/search,
+true,Schneider Electric,icims,careers-se,https://careers-se.icims.com/jobs/search,
+true,Scientific Research Corporation,icims,careers-scires,https://careers-scires.icims.com/jobs/search,
+true,Snap-on,icims,careers-snapon,https://careers-snapon.icims.com/jobs/search,
+true,Stellant Systems,icims,careers-stellantsystems,https://careers-stellantsystems.icims.com/jobs/search,
+true,Stifel,icims,careers-stifel,https://careers-stifel.icims.com/jobs/search,
+true,StoneX Group,icims,careers-stonex,https://careers-stonex.icims.com/jobs/search,
+true,Susquehanna International Group (SIG),icims,careers-sig,https://careers-sig.icims.com/jobs/search,
+true,Uber,icims,university-uber,https://university-uber.icims.com/jobs/search,
+true,United States Tennis Association,icims,careers-usopen,https://careers-usopen.icims.com/jobs/search,
+true,Urban Science,icims,careers-urbanscience,https://careers-urbanscience.icims.com/jobs/search,
+true,W.R. Berkley,icims,careers-berkley,https://careers-berkley.icims.com/jobs/search,
+true,Walter P Moore,icims,careers-walterpmoore,https://careers-walterpmoore.icims.com/jobs/search,
+true,Waters Corporation,icims,uscareers-waters,https://uscareers-waters.icims.com/jobs/search,
+true,"WiSC Enterprises, LLC",icims,careers-wiscenterprises,https://careers-wiscenterprises.icims.com/jobs/search,
+true,Noda,teamtailor,noda-1720000970,https://noda-1720000970.teamtailor.com/jobs,
+true,3M,workday,,https://3m.wd1.myworkdayjobs.com/Search,"{""host"":""3m.wd1.myworkdayjobs.com"",""tenant"":""3m"",""site"":""Search"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,ABB,workday,,https://abb.wd3.myworkdayjobs.com/external_career_page,"{""host"":""abb.wd3.myworkdayjobs.com"",""tenant"":""abb"",""site"":""external_career_page"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Abbott,workday,,https://abbott.wd5.myworkdayjobs.com/abbottcareers,"{""host"":""abbott.wd5.myworkdayjobs.com"",""tenant"":""abbott"",""site"":""abbottcareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,ABC Fitness,workday,,https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices,"{""host"":""abcfinancial.wd5.myworkdayjobs.com"",""tenant"":""abcfinancial"",""site"":""abcfinancialservices"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Accenture,workday,,https://accenture.wd103.myworkdayjobs.com/AccentureCareers,"{""host"":""accenture.wd103.myworkdayjobs.com"",""tenant"":""accenture"",""site"":""AccentureCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Accuray,workday,,https://accuray.wd5.myworkdayjobs.com/external,"{""host"":""accuray.wd5.myworkdayjobs.com"",""tenant"":""accuray"",""site"":""external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,AeroVironment,workday,,https://avav.wd1.myworkdayjobs.com/avav,"{""host"":""avav.wd1.myworkdayjobs.com"",""tenant"":""avav"",""site"":""avav"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Airgas,workday,,https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer,"{""host"":""airliquidehr.wd3.myworkdayjobs.com"",""tenant"":""airliquidehr"",""site"":""airgasexternalcareer"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Allstate Insurance Company,workday,,https://allstate.wd5.myworkdayjobs.com/allstate_careers,"{""host"":""allstate.wd5.myworkdayjobs.com"",""tenant"":""allstate"",""site"":""allstate_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Altera Corporation,workday,,https://altera.wd1.myworkdayjobs.com/altera,"{""host"":""altera.wd1.myworkdayjobs.com"",""tenant"":""altera"",""site"":""altera"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Ambarella,workday,,https://ambarella.wd108.myworkdayjobs.com/ambarella,"{""host"":""ambarella.wd108.myworkdayjobs.com"",""tenant"":""ambarella"",""site"":""ambarella"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Amcor,workday,,https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site,"{""host"":""amcor.wd5.myworkdayjobs.com"",""tenant"":""amcor"",""site"":""amcor_external_career_site"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Amentum,workday,,https://pae.wd1.myworkdayjobs.com/amentum_careers,"{""host"":""pae.wd1.myworkdayjobs.com"",""tenant"":""pae"",""site"":""amentum_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,American Century Investments,workday,,https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments,"{""host"":""americancentury.wd5.myworkdayjobs.com"",""tenant"":""americancentury"",""site"":""AmericanCenturyInvestments"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Analog Devices,workday,,https://analogdevices.wd1.myworkdayjobs.com/External,"{""host"":""analogdevices.wd1.myworkdayjobs.com"",""tenant"":""analogdevices"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Analytical Mechanics Associates,workday,,https://amainc.wd12.myworkdayjobs.com/ama_careers,"{""host"":""amainc.wd12.myworkdayjobs.com"",""tenant"":""amainc"",""site"":""ama_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Apex Fintech Solutions,workday,,https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions,"{""host"":""peak6group.wd1.myworkdayjobs.com"",""tenant"":""peak6group"",""site"":""apexfintechsolutions"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Apollo Global,workday,,https://athene.wd5.myworkdayjobs.com/Apollo_Careers,"{""host"":""athene.wd5.myworkdayjobs.com"",""tenant"":""athene"",""site"":""Apollo_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Applied Materials,workday,,https://amat.wd1.myworkdayjobs.com/External,"{""host"":""amat.wd1.myworkdayjobs.com"",""tenant"":""amat"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Ardian,workday,,https://ardian.wd103.myworkdayjobs.com/ArdianCareers,"{""host"":""ardian.wd103.myworkdayjobs.com"",""tenant"":""ardian"",""site"":""ArdianCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Argonne National Laboratory,workday,,https://argonne.wd1.myworkdayjobs.com/EDU_PUB,"{""host"":""argonne.wd1.myworkdayjobs.com"",""tenant"":""argonne"",""site"":""EDU_PUB"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,AriensCo,workday,,https://arienscompany.wd5.myworkdayjobs.com/external,"{""host"":""arienscompany.wd5.myworkdayjobs.com"",""tenant"":""arienscompany"",""site"":""external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Arlo,workday,,https://arlo.wd12.myworkdayjobs.com/external_careers,"{""host"":""arlo.wd12.myworkdayjobs.com"",""tenant"":""arlo"",""site"":""external_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,ARRAY Technologies,workday,,https://arraytechinc.wd5.myworkdayjobs.com/Array_Careers,"{""host"":""arraytechinc.wd5.myworkdayjobs.com"",""tenant"":""arraytechinc"",""site"":""Array_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Arrowstreet Capital,workday,,https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers,"{""host"":""arrowstreetcapital.wd5.myworkdayjobs.com"",""tenant"":""arrowstreetcapital"",""site"":""Campus_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Ascensus,workday,,https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers,"{""host"":""ascensushr.wd1.myworkdayjobs.com"",""tenant"":""ascensushr"",""site"":""ascensuscareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,ASM Global,workday,,https://asmglobal.wd1.myworkdayjobs.com/careers,"{""host"":""asmglobal.wd1.myworkdayjobs.com"",""tenant"":""asmglobal"",""site"":""careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,AspenTech,workday,,https://aspentech.wd5.myworkdayjobs.com/aspentech,"{""host"":""aspentech.wd5.myworkdayjobs.com"",""tenant"":""aspentech"",""site"":""aspentech"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,AssetWorks,workday,,https://volarisgroup.wd3.myworkdayjobs.com/AssetWorks,"{""host"":""volarisgroup.wd3.myworkdayjobs.com"",""tenant"":""volarisgroup"",""site"":""AssetWorks"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Assurant,workday,,https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting,"{""host"":""assurant.wd1.myworkdayjobs.com"",""tenant"":""assurant"",""site"":""External_Limited_Posting"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,automotiveMastermind,workday,,https://spgi.wd5.myworkdayjobs.com/aM_Careers,"{""host"":""spgi.wd5.myworkdayjobs.com"",""tenant"":""spgi"",""site"":""aM_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Axos Bank,workday,,https://axos.wd5.myworkdayjobs.com/Axos,"{""host"":""axos.wd5.myworkdayjobs.com"",""tenant"":""axos"",""site"":""Axos"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Baird,workday,,https://baird.wd1.myworkdayjobs.com/careers,"{""host"":""baird.wd1.myworkdayjobs.com"",""tenant"":""baird"",""site"":""careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Baker Hughes,workday,,https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes,"{""host"":""bakerhughes.wd5.myworkdayjobs.com"",""tenant"":""bakerhughes"",""site"":""BakerHughes"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Baxter International,workday,,https://baxter.wd1.myworkdayjobs.com/baxter,"{""host"":""baxter.wd1.myworkdayjobs.com"",""tenant"":""baxter"",""site"":""baxter"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Becton Dickinson,workday,,https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA,"{""host"":""bdx.wd1.myworkdayjobs.com"",""tenant"":""bdx"",""site"":""EXTERNAL_CAREER_SITE_USA"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,BeOne,workday,,https://beigene.wd5.myworkdayjobs.com/beigene,"{""host"":""beigene.wd5.myworkdayjobs.com"",""tenant"":""beigene"",""site"":""beigene"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,BigCommerce,workday,,https://bigcommerce.wd12.myworkdayjobs.com/Commerce,"{""host"":""bigcommerce.wd12.myworkdayjobs.com"",""tenant"":""bigcommerce"",""site"":""Commerce"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Biogen,workday,,https://biibhr.wd3.myworkdayjobs.com/external,"{""host"":""biibhr.wd3.myworkdayjobs.com"",""tenant"":""biibhr"",""site"":""external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Blue Cross and Blue Shield of Kansas,workday,,https://bcbsks.wd1.myworkdayjobs.com/External,"{""host"":""bcbsks.wd1.myworkdayjobs.com"",""tenant"":""bcbsks"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Blue Origin,workday,,https://blueorigin.wd5.myworkdayjobs.com/blueorigin,"{""host"":""blueorigin.wd5.myworkdayjobs.com"",""tenant"":""blueorigin"",""site"":""blueorigin"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Bose,workday,,https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers,"{""host"":""boseallaboutme.wd503.myworkdayjobs.com"",""tenant"":""boseallaboutme"",""site"":""Bose_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Boston Dynamics,workday,,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics,"{""host"":""bostondynamics.wd1.myworkdayjobs.com"",""tenant"":""bostondynamics"",""site"":""Boston_Dynamics"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Brookfield,workday,,https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate,"{""host"":""brookfield.wd5.myworkdayjobs.com"",""tenant"":""brookfield"",""site"":""brookfieldprivate"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CACI,workday,,https://caci.wd1.myworkdayjobs.com/external,"{""host"":""caci.wd1.myworkdayjobs.com"",""tenant"":""caci"",""site"":""external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Cadence Design Systems,workday,,https://cadence.wd1.myworkdayjobs.com/External_Careers,"{""host"":""cadence.wd1.myworkdayjobs.com"",""tenant"":""cadence"",""site"":""External_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CAE,workday,,https://cae.wd3.myworkdayjobs.com/career,"{""host"":""cae.wd3.myworkdayjobs.com"",""tenant"":""cae"",""site"":""career"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CAI,workday,,https://cai.wd5.myworkdayjobs.com/computer_aid,"{""host"":""cai.wd5.myworkdayjobs.com"",""tenant"":""cai"",""site"":""computer_aid"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Calix,workday,,https://calix.wd1.myworkdayjobs.com/External,"{""host"":""calix.wd1.myworkdayjobs.com"",""tenant"":""calix"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Cambia Health Solutions,workday,,https://cambiahealth.wd1.myworkdayjobs.com/External,"{""host"":""cambiahealth.wd1.myworkdayjobs.com"",""tenant"":""cambiahealth"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Cambium Learning Group,workday,,https://cambiumlearning.wd1.myworkdayjobs.com/camb,"{""host"":""cambiumlearning.wd1.myworkdayjobs.com"",""tenant"":""cambiumlearning"",""site"":""camb"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Capital One,workday,,https://capitalone.wd12.myworkdayjobs.com/Capital_One,"{""host"":""capitalone.wd12.myworkdayjobs.com"",""tenant"":""capitalone"",""site"":""Capital_One"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CareSource,workday,,https://caresource.wd1.myworkdayjobs.com/caresource,"{""host"":""caresource.wd1.myworkdayjobs.com"",""tenant"":""caresource"",""site"":""caresource"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Caterpillar Inc.,workday,,https://cat.wd5.myworkdayjobs.com/CaterpillarCareers,"{""host"":""cat.wd5.myworkdayjobs.com"",""tenant"":""cat"",""site"":""CaterpillarCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CCC Intelligent Solutions,workday,,https://cccis.wd1.myworkdayjobs.com/broadbean_external,"{""host"":""cccis.wd1.myworkdayjobs.com"",""tenant"":""cccis"",""site"":""broadbean_external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Centific,workday,,https://centific.wd1.myworkdayjobs.com/Centific_Global,"{""host"":""centific.wd1.myworkdayjobs.com"",""tenant"":""centific"",""site"":""Centific_Global"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Cerence,workday,,https://cerence.wd5.myworkdayjobs.com/Cerence,"{""host"":""cerence.wd5.myworkdayjobs.com"",""tenant"":""cerence"",""site"":""Cerence"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Ciena,workday,,https://ciena.wd5.myworkdayjobs.com/Careers,"{""host"":""ciena.wd5.myworkdayjobs.com"",""tenant"":""ciena"",""site"":""Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Circle,workday,,https://circle.wd1.myworkdayjobs.com/Circle,"{""host"":""circle.wd1.myworkdayjobs.com"",""tenant"":""circle"",""site"":""Circle"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Cisive,workday,,https://cisive.wd108.myworkdayjobs.com/Cisive,"{""host"":""cisive.wd108.myworkdayjobs.com"",""tenant"":""cisive"",""site"":""Cisive"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,City of Austin,workday,,https://austintexas.wd5.myworkdayjobs.com/COA_Careers,"{""host"":""austintexas.wd5.myworkdayjobs.com"",""tenant"":""austintexas"",""site"":""COA_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,City of Baltimore,workday,,https://baltimorecity.wd1.myworkdayjobs.com/External,"{""host"":""baltimorecity.wd1.myworkdayjobs.com"",""tenant"":""baltimorecity"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CLEAResult,workday,,https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers,"{""host"":""clearesult.wd1.myworkdayjobs.com"",""tenant"":""clearesult"",""site"":""CLEAResult_External_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CME Group,workday,,https://cmegroup.wd1.myworkdayjobs.com/cme_careers,"{""host"":""cmegroup.wd1.myworkdayjobs.com"",""tenant"":""cmegroup"",""site"":""cme_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CoorsTek,workday,,https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers,"{""host"":""coorstek.wd1.myworkdayjobs.com"",""tenant"":""coorstek"",""site"":""CoorsTekCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Copart,workday,,https://copart.wd12.myworkdayjobs.com/copart,"{""host"":""copart.wd12.myworkdayjobs.com"",""tenant"":""copart"",""site"":""copart"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CoStar Group,workday,,https://costar.wd1.myworkdayjobs.com/CoStarCareers,"{""host"":""costar.wd1.myworkdayjobs.com"",""tenant"":""costar"",""site"":""CoStarCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Crowdstrike,workday,,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers,"{""host"":""crowdstrike.wd5.myworkdayjobs.com"",""tenant"":""crowdstrike"",""site"":""crowdstrikecareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,CSA Group,workday,,https://csagroup.wd3.myworkdayjobs.com/csagroup,"{""host"":""csagroup.wd3.myworkdayjobs.com"",""tenant"":""csagroup"",""site"":""csagroup"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Delta Dental,workday,,https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan,"{""host"":""rhsc.wd5.myworkdayjobs.com"",""tenant"":""rhsc"",""site"":""delta_dental_of_michigan"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Denver,workday,,https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs,"{""host"":""denver.wd1.myworkdayjobs.com"",""tenant"":""denver"",""site"":""CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Direct Supply,workday,,https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers,"{""host"":""directsupply.wd501.myworkdayjobs.com"",""tenant"":""directsupply"",""site"":""direct-supply-careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,DotDash Meredith,workday,,https://meredith.wd5.myworkdayjobs.com/EXT,"{""host"":""meredith.wd5.myworkdayjobs.com"",""tenant"":""meredith"",""site"":""EXT"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Dow Chemical Company,workday,,https://dow.wd1.myworkdayjobs.com/ExternalCareers,"{""host"":""dow.wd1.myworkdayjobs.com"",""tenant"":""dow"",""site"":""ExternalCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Dow Jones,workday,,https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career,"{""host"":""dowjones.wd1.myworkdayjobs.com"",""tenant"":""dowjones"",""site"":""Dow_Jones_Career"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,DraftKings,workday,,https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal,"{""host"":""draftkings.wd1.myworkdayjobs.com"",""tenant"":""draftkings"",""site"":""Campus_Career_Portal"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Draper,workday,,https://draper.wd5.myworkdayjobs.com/Draper_Careers,"{""host"":""draper.wd5.myworkdayjobs.com"",""tenant"":""draper"",""site"":""Draper_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,DXC Technology,workday,,https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs,"{""host"":""dxctechnology.wd1.myworkdayjobs.com"",""tenant"":""dxctechnology"",""site"":""dxcjobs"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,ENOVIS,workday,,https://enovis.wd5.myworkdayjobs.com/enovis,"{""host"":""enovis.wd5.myworkdayjobs.com"",""tenant"":""enovis"",""site"":""enovis"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Equinix,workday,,https://equinix.wd1.myworkdayjobs.com/External,"{""host"":""equinix.wd1.myworkdayjobs.com"",""tenant"":""equinix"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Euronext,workday,,https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page,"{""host"":""hrhub.wd3.myworkdayjobs.com"",""tenant"":""hrhub"",""site"":""Euronext_Career_Page"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Expedia Group,workday,,https://expedia.wd108.myworkdayjobs.com/private,"{""host"":""expedia.wd108.myworkdayjobs.com"",""tenant"":""expedia"",""site"":""private"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Fidelity Investments,workday,,https://fmr.wd1.myworkdayjobs.com/targeted,"{""host"":""fmr.wd1.myworkdayjobs.com"",""tenant"":""fmr"",""site"":""targeted"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,First American,workday,,https://firstam.wd1.myworkdayjobs.com/firstamericancareers,"{""host"":""firstam.wd1.myworkdayjobs.com"",""tenant"":""firstam"",""site"":""firstamericancareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,First National Bank,workday,,https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP,"{""host"":""fnbcorp.wd501.myworkdayjobs.com"",""tenant"":""fnbcorp"",""site"":""FNBCORP"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,First Quality,workday,,https://firstquality.wd5.myworkdayjobs.com/firstquality,"{""host"":""firstquality.wd5.myworkdayjobs.com"",""tenant"":""firstquality"",""site"":""firstquality"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Fiserv,workday,,https://fiserv.wd5.myworkdayjobs.com/ext,"{""host"":""fiserv.wd5.myworkdayjobs.com"",""tenant"":""fiserv"",""site"":""ext"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Fresenius Medical Care,workday,,https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme,"{""host"":""freseniusmedicalcare.wd3.myworkdayjobs.com"",""tenant"":""freseniusmedicalcare"",""site"":""fme"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,GE Healthcare,workday,,https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite,"{""host"":""gehc.wd5.myworkdayjobs.com"",""tenant"":""gehc"",""site"":""GEHC_ExternalSite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,GE Vernova,workday,,https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite,"{""host"":""gevernova.wd5.myworkdayjobs.com"",""tenant"":""gevernova"",""site"":""vernova_externalsite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Geisinger,workday,,https://geisinger.wd5.myworkdayjobs.com/geisingerexternal,"{""host"":""geisinger.wd5.myworkdayjobs.com"",""tenant"":""geisinger"",""site"":""geisingerexternal"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Generac,workday,,https://generac.wd5.myworkdayjobs.com/external,"{""host"":""generac.wd5.myworkdayjobs.com"",""tenant"":""generac"",""site"":""external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,General Dynamics Information Technology,workday,,https://gdit.wd5.myworkdayjobs.com/external_career_site,"{""host"":""gdit.wd5.myworkdayjobs.com"",""tenant"":""gdit"",""site"":""external_career_site"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Genmab,workday,,https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site,"{""host"":""genmab.wd3.myworkdayjobs.com"",""tenant"":""genmab"",""site"":""Genmab_Careers_Site"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Gentex Corporation,workday,,https://gentex.wd5.myworkdayjobs.com/Gentex,"{""host"":""gentex.wd5.myworkdayjobs.com"",""tenant"":""gentex"",""site"":""Gentex"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Genuine Parts Company,workday,,https://genpt.wd1.myworkdayjobs.com/Careers,"{""host"":""genpt.wd1.myworkdayjobs.com"",""tenant"":""genpt"",""site"":""Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Glencore,workday,,https://glencorecorp.wd3.myworkdayjobs.com/External,"{""host"":""glencorecorp.wd3.myworkdayjobs.com"",""tenant"":""glencorecorp"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Global Infrastructure,workday,,https://gi.wd1.myworkdayjobs.com/Global_Infrastructure,"{""host"":""gi.wd1.myworkdayjobs.com"",""tenant"":""gi"",""site"":""Global_Infrastructure"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,GlobalFoundries,workday,,https://globalfoundries.wd1.myworkdayjobs.com/External,"{""host"":""globalfoundries.wd1.myworkdayjobs.com"",""tenant"":""globalfoundries"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,GoodRx,workday,,https://goodrx.wd1.myworkdayjobs.com/Careers,"{""host"":""goodrx.wd1.myworkdayjobs.com"",""tenant"":""goodrx"",""site"":""Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Goosehead Insurance,workday,,https://goosehead.wd503.myworkdayjobs.com/Careers,"{""host"":""goosehead.wd503.myworkdayjobs.com"",""tenant"":""goosehead"",""site"":""Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Granite Construction,workday,,https://granite.wd1.myworkdayjobs.com/careers,"{""host"":""granite.wd1.myworkdayjobs.com"",""tenant"":""granite"",""site"":""careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Group 1001,workday,,https://group1001wd.wd5.myworkdayjobs.com/careers,"{""host"":""group1001wd.wd5.myworkdayjobs.com"",""tenant"":""group1001wd"",""site"":""careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,HARMAN International,workday,,https://harman.wd3.myworkdayjobs.com/HARMAN,"{""host"":""harman.wd3.myworkdayjobs.com"",""tenant"":""harman"",""site"":""HARMAN"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Harris Computer,workday,,https://harriscomputer.wd3.myworkdayjobs.com/1,"{""host"":""harriscomputer.wd3.myworkdayjobs.com"",""tenant"":""harriscomputer"",""site"":""1"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Heidelberg Materials,workday,,https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site,"{""host"":""heidelbergmaterials.wd3.myworkdayjobs.com"",""tenant"":""heidelbergmaterials"",""site"":""global_hm_career_site"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Hendrick Motorsports,workday,,https://hendrick.wd5.myworkdayjobs.com/HMSCareers,"{""host"":""hendrick.wd5.myworkdayjobs.com"",""tenant"":""hendrick"",""site"":""HMSCareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Hewlett Packard (HP),workday,,https://hp.wd5.myworkdayjobs.com/externalcareersite,"{""host"":""hp.wd5.myworkdayjobs.com"",""tenant"":""hp"",""site"":""externalcareersite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Hewlett Packard Enterprise,workday,,https://hpe.wd5.myworkdayjobs.com/acjobsite,"{""host"":""hpe.wd5.myworkdayjobs.com"",""tenant"":""hpe"",""site"":""acjobsite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Hitachi,workday,,https://hitachi.wd1.myworkdayjobs.com/hitachi,"{""host"":""hitachi.wd1.myworkdayjobs.com"",""tenant"":""hitachi"",""site"":""hitachi"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Howden,workday,,https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External,"{""host"":""hyperiongrp.wd3.myworkdayjobs.com"",""tenant"":""hyperiongrp"",""site"":""Hyperion_External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,ICF International,workday,,https://icf.wd5.myworkdayjobs.com/icfexternal_career_site,"{""host"":""icf.wd5.myworkdayjobs.com"",""tenant"":""icf"",""site"":""icfexternal_career_site"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Illumina,workday,,https://illumina.wd1.myworkdayjobs.com/illumina-careers,"{""host"":""illumina.wd1.myworkdayjobs.com"",""tenant"":""illumina"",""site"":""illumina-careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Imerys,workday,,https://imerys.wd3.myworkdayjobs.com/imerys-careers,"{""host"":""imerys.wd3.myworkdayjobs.com"",""tenant"":""imerys"",""site"":""imerys-careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Insomniac,workday,,https://livenation.wd503.myworkdayjobs.com/InsomniacExternalSite,"{""host"":""livenation.wd503.myworkdayjobs.com"",""tenant"":""livenation"",""site"":""InsomniacExternalSite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Insulet Corporation,workday,,https://insulet.wd5.myworkdayjobs.com/insuletcareers,"{""host"":""insulet.wd5.myworkdayjobs.com"",""tenant"":""insulet"",""site"":""insuletcareers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Intapp,workday,,https://intapp.wd1.myworkdayjobs.com/Intapp,"{""host"":""intapp.wd1.myworkdayjobs.com"",""tenant"":""intapp"",""site"":""Intapp"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Intel,workday,,https://intel.wd1.myworkdayjobs.com/external,"{""host"":""intel.wd1.myworkdayjobs.com"",""tenant"":""intel"",""site"":""external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Interdigital,workday,,https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern,"{""host"":""interdigital.wd5.myworkdayjobs.com"",""tenant"":""interdigital"",""site"":""InterDigital_Intern"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Intuitive Research and Technology Corporation,workday,,https://intuitive.wd1.myworkdayjobs.com/irtc_careers,"{""host"":""intuitive.wd1.myworkdayjobs.com"",""tenant"":""intuitive"",""site"":""irtc_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,iRhythm Technologies,workday,,https://irhythmtech.wd5.myworkdayjobs.com/irhythm,"{""host"":""irhythmtech.wd5.myworkdayjobs.com"",""tenant"":""irhythmtech"",""site"":""irhythm"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Jabil,workday,,https://jabil.wd5.myworkdayjobs.com/jabil_careers,"{""host"":""jabil.wd5.myworkdayjobs.com"",""tenant"":""jabil"",""site"":""jabil_careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Jain Global,workday,,https://jainglobal.wd5.myworkdayjobs.com/ExternalSite,"{""host"":""jainglobal.wd5.myworkdayjobs.com"",""tenant"":""jainglobal"",""site"":""ExternalSite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Jefferson Health,workday,,https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal,"{""host"":""jeffersonhealth.wd5.myworkdayjobs.com"",""tenant"":""jeffersonhealth"",""site"":""ThomasJeffersonExternal"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,JM Family,workday,,https://jmfamily.wd1.myworkdayjobs.com/jmfamily_external,"{""host"":""jmfamily.wd1.myworkdayjobs.com"",""tenant"":""jmfamily"",""site"":""jmfamily_external"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Johnson Controls,workday,,https://jci.wd5.myworkdayjobs.com/JCI,"{""host"":""jci.wd5.myworkdayjobs.com"",""tenant"":""jci"",""site"":""JCI"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Jonas Software,workday,,https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada,"{""host"":""talentmanagementsolution.wd3.myworkdayjobs.com"",""tenant"":""talentmanagementsolution"",""site"":""JonasSoftwareCanada"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,KBR,workday,,https://kbr.wd5.myworkdayjobs.com/KBR_Careers,"{""host"":""kbr.wd5.myworkdayjobs.com"",""tenant"":""kbr"",""site"":""KBR_Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,KION Group,workday,,https://kiongroup.wd3.myworkdayjobs.com/kiongroup,"{""host"":""kiongroup.wd3.myworkdayjobs.com"",""tenant"":""kiongroup"",""site"":""kiongroup"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,KLA,workday,,https://kla.wd1.myworkdayjobs.com/UR,"{""host"":""kla.wd1.myworkdayjobs.com"",""tenant"":""kla"",""site"":""UR"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+false,KLA Corporation,workday,,https://kla.wd1.myworkdayjobs.com/search,"{""note"":""Disabled duplicate; KLA university/campus portal is enabled."",""host"":""kla.wd1.myworkdayjobs.com"",""tenant"":""kla"",""site"":""search"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Kobo,workday,,https://rakuten.wd1.myworkdayjobs.com/Kobo,"{""host"":""rakuten.wd1.myworkdayjobs.com"",""tenant"":""rakuten"",""site"":""Kobo"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Leidos,workday,,https://leidos.wd5.myworkdayjobs.com/External,"{""host"":""leidos.wd5.myworkdayjobs.com"",""tenant"":""leidos"",""site"":""External"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Leonardo,workday,,https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite,"{""host"":""leonardocompany.wd3.myworkdayjobs.com"",""tenant"":""leonardocompany"",""site"":""LeonardoCareerSite"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Life Fitness,workday,,https://lifefitness.wd1.myworkdayjobs.com/searchLFN,"{""host"":""lifefitness.wd1.myworkdayjobs.com"",""tenant"":""lifefitness"",""site"":""searchLFN"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+true,Littelfuse,workday,,https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers,"{""host"":""littelfuse.wd1.myworkdayjobs.com"",""tenant"":""littelfuse"",""site"":""Littelfuse-Careers"",""max_pages"":2,""limit"":20,""fetch_details"":false}"
+false,General Motors,custom_html,,https://search-careers.gm.com/en/,"{""note"":""Career site appears blocked/unsupported by current adapters; needs a GM-specific custom adapter before enabling.""}"
+false,Honeywell,custom_html,,https://careers.honeywell.com/us/en/search-results,"{""note"":""Oracle Candidate Experience career site; needs an Oracle/CX adapter before enabling.""}"
+false,Symbotic,custom_html,,https://www.symbotic.com/careers/open-positions/,"{""note"":""Career site appears blocked/unsupported by current adapters; needs a custom adapter before enabling.""}"
+false,Example SmartRecruiters,smartrecruiters,TODO,https://jobs.smartrecruiters.com/TODO,
+false,Example Workable,workable,TODO,https://apply.workable.com/TODO,
+false,Example BambooHR,bamboohr,TODO,https://TODO.bamboohr.com/careers,
+false,Example Recruitee,recruitee,TODO,https://TODO.recruitee.com,
+false,Example iCIMS,icims,TODO,https://TODO.icims.com/jobs/search,
+false,Example Jobvite,jobvite,TODO,https://jobs.jobvite.com/TODO,
+false,Example Personio,personio,TODO,https://TODO.jobs.personio.de,
+false,Example Teamtailor,teamtailor,TODO,https://TODO.teamtailor.com/jobs,
+false,Example Custom,custom_html,,https://example.com/careers,"{""job_selector"": "".job-card"", ""title_selector"": "".job-title"", ""location_selector"": "".location"", ""url_selector"": ""a"", ""description_selector"": "".description""}"
